@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mock-weave"
+version = "1.0.0"
+description = "Generate realistic, schema-aware mock data for APIs from OpenAPI/JSON Schema specs"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "mock-weave contributors"}]
+keywords = ["mock", "data", "openapi", "json-schema", "faker", "testing", "api"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "click>=8.0",
+    "faker>=20.0",
+    "pyyaml>=6.0",
+    "jsonschema>=4.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.20.0",
+]
+
+[project.scripts]
+mock-weave = "mock_weave.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["mock_weave*"]
