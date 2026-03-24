@@ -1,5 +1,8 @@
 # mock-weave
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 **Generate realistic, schema-aware mock data for APIs from OpenAPI/JSON Schema specs.**
 
 Stop writing mock data by hand. Feed mock-weave your schema and get production-realistic test data -- emails that look like emails, prices that look like prices, and foreign keys that actually reference valid IDs.
